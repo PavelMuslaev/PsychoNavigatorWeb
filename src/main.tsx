@@ -13,7 +13,7 @@ const materials = [
 ] as const;
 
 function Portrait() {
-  const url = import.meta.env.VITE_PORTRAIT_URL;
+  const url = import.meta.env.VITE_PORTRAIT_URL?.trim() || `${import.meta.env.BASE_URL}portrait.jpg`;
   const [failed, setFailed] = useState(false);
   return (
     <figure>
