@@ -1,0 +1,20 @@
+[project]
+name = "psychonavigatorweb"
+version = "0.1.0"
+description = "Web client for PsychoNavigatorAPI"
+requires-python = ">=3.14"
+dependencies = [
+    "authlib>=1.7,<2",
+    "fastapi>=0.139,<1",
+    "httpx[socks]>=0.28,<1",
+    "itsdangerous>=2.2,<3",
+    "joserfc>=1.6,<2",
+    "pydantic-settings>=2.14,<3",
+    "uvicorn>=0.51,<1",
+]
+
+[dependency-groups]
+dev = ["pytest>=9.1,<10", "ruff>=0.15,<1"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

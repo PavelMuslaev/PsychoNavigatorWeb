@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="ПсихНавигатор — психологические опросники и история прохождений">
+  <title>ПсихНавигатор</title>
+  <link rel="stylesheet" href="/static/styles.css">
+  <script type="module" src="/static/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#content">К содержимому</a>
+  <div class="viewport">
+    <div class="site" id="site">
+      <header class="site-header">
+        <a class="brand" href="#home">ПсихНавигатор</a>
+        <nav aria-label="Основная навигация">
+          <a href="#about">О психологе</a>
+          <a href="#tests">Тесты</a>
+          <a href="#materials">Материалы</a>
+          <a href="#history">Моя история</a>
+          <button type="button" id="theme" class="theme" aria-pressed="false">Тёмная тема</button>
+        </nav>
+      </header>
+      <main id="content" tabindex="-1"></main>
+      <footer class="site-footer">
+        <a class="brand" href="#home">ПсихНавигатор</a>
+        <a href="#booking">Консультации</a>
+        <a href="#admin">Панель психолога</a>
+      </footer>
+      <dialog id="confirm" aria-labelledby="delete-title">
+        <form method="dialog">
+          <h2 id="delete-title">Удалить результат?</h2>
+          <p>Запись исчезнет из общей истории сайта и Telegram-бота.</p>
+          <div class="actions">
+            <button value="cancel" autofocus>Отмена</button>
+            <button class="primary" value="delete">Удалить</button>
+          </div>
+        </form>
+      </dialog>
+    </div>
+  </div>
+</body>
+</html>
