@@ -52,8 +52,7 @@ button {
   container-type: inline-size;
   min-height: 100vh;
 }
-.site,
-dialog {
+.site {
   --bg: #faf1e8;
   --paper: #f4e5d6;
   --ink: #391b11;
@@ -73,8 +72,7 @@ dialog {
 [data-theme="dark"] {
   color-scheme: dark;
 }
-.site[data-theme="dark"],
-.site[data-theme="dark"] dialog {
+.site[data-theme="dark"] {
   --bg: #241a16;
   --paper: #32251e;
   --ink: #fff0e1;
@@ -325,9 +323,6 @@ button[disabled] {
   gap: 9px;
   margin-top: 18px;
 }
-.step .options button {
-  justify-content: flex-start;
-}
 .notice {
   margin-top: 15px;
   font-weight: 700;
@@ -339,22 +334,6 @@ button[disabled] {
   gap: 3px 15px;
   margin-top: 16px;
   max-width: 460px;
-}
-.row {
-  display: flex;
-  justify-content: space-between;
-  gap: 12px;
-  align-items: center;
-  flex-wrap: wrap;
-}
-dialog {
-  max-width: min(90vw, 430px);
-  border: 1px solid var(--line);
-  border-radius: var(--rad);
-  padding: 23px;
-}
-dialog::backdrop {
-  background: #110f0cc0;
 }
 @media (prefers-reduced-motion: no-preference) {
   .button,
@@ -498,4 +477,12 @@ fieldset.options {
   .quick-links h2 {
     width: 100%;
   }
+}
+
+.result-scales details dl {
+  display: block;
+}
+
+.result-scales details .score {
+  margin-top: 6px;
 }
